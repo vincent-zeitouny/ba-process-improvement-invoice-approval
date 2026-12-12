@@ -1,0 +1,9 @@
+id,stage,step,actor,touch_min,wait_h,share,value_type
+T1,approve,Supplier sends PDF to the shared AP inbox,AP clerk,1,0,1,BVA
+T2,approve,Capture invoice data with a template or OCR and check it,AP clerk,3,2,1,BVA
+T3,approve,System matches invoice to PO and goods receipt automatically,System,1,0,1,VA
+T4,approve,Manager approves by e-mail link (only over $5000 or mismatched),Department manager,1,8,0.30,VA
+T5,approve,Resolve mismatch with supplier or warehouse,AP clerk,20,24,0.10,NVA
+T6,approve,Finance manager approval (only over $20000),Finance manager,2,8,0.05,VA
+T7,pay,Pay in the twice-weekly payment run,AP clerk,2,42,1,VA
+T8,pay,Invoice archived automatically,System,0,0,1,BVA

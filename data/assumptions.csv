@@ -1,0 +1,7 @@
+name,value,unit,note
+invoices_per_month,400,invoices,Average monthly supplier invoices
+staff_cost_per_hour,10,USD/hour,Blended hourly cost of AP clerk and manager time
+one_off_cost,6000,USD,"Set-up: workflow configuration, invoice templates and training"
+monthly_tool_cost,150,USD/month,Workflow and OCR subscriptions
+late_payment_rate_as_is,0.18,share,Share of invoices paid after the due date today
+late_payment_rate_to_be,0.03,share,Expected share paid late after the change

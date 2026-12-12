@@ -1,0 +1,10 @@
+id,stage,step,actor,touch_min,wait_h,share,value_type
+A1,approve,Receive invoice by email or paper,AP clerk,2,0,1,BVA
+A2,approve,Type invoice into the accounting system,AP clerk,8,4,1,BVA
+A3,approve,Find the PO and goods receipt and match them by hand,AP clerk,10,8,1,VA
+A4,approve,Print invoice and route it to the department manager,AP clerk,3,48,1,NVA
+A5,approve,Manager signs the paper invoice,Department manager,2,24,1,VA
+A6,approve,Resolve mismatch with supplier or warehouse,AP clerk,30,72,0.20,NVA
+A7,approve,Finance manager second approval,Finance manager,2,24,1,NVA
+A8,pay,Enter payment in the bank portal at the weekly payment run,AP clerk,5,60,1,VA
+A9,pay,File the paper copy,AP clerk,3,0,1,NVA

@@ -1,0 +1,27 @@
+                                 As-is     To-be    Change
+Steps                                9         8      -11%
+Touch time (min/invoice)          41.0       9.4      -77%
+Receipt to approval (days)         5.1       0.3      -94%
+Receipt to payment (days)          7.6       2.1      -73%
+Approval cycle efficiency        0.45%     1.68%      276%
+
+Touch time by value type (min/invoice)
+  VA   as-is  17.0   to-be   3.4
+  BVA  as-is  10.0   to-be   4.0
+  NVA  as-is  14.0   to-be   2.0
+
+Business case
+  Staff hours per month       273.3 ->   62.7  (saves 210.7 h)
+  Staff cost saving / month $2,107
+  Net saving / month        $1,957  (after $150 tools)
+  Net saving / year         $23,480
+  One-off cost              $6,000
+  Payback                   3.1 months
+  Year-1 ROI                224%
+  Late invoices / month     72 -> 12
+
+Sensitivity: payback in months
+  invoices/month      $6/h    $10/h    $14/h
+  250                 9.4      5.1      3.5
+  400                 5.4      3.1      2.1
+  600                 3.4      2.0      1.4
